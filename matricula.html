@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula - César Henrique</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>César Henrique</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre Mim</a></li>
+                    <li><a href="planos.html" class="nav-link">Planos</a></li>
+                    <li><a href="resultados.html" class="nav-link">Resultados</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Principal -->
+        <section class="principal-matricula">
+            <div class="container">
+                <h1>Matricule-se Agora</h1>
+                <p>Preencha o formulário abaixo e dê o primeiro passo rumo à sua transformação</p>
+            </div>
+        </section>
+
+        <!-- Formulário de Matrícula -->
+        <section class="enrollment-form">
+            <form id="enrollmentForm" class="form-container">
+                <fieldset class="form-section">
+                    <legend><h2>Dados Pessoais</h2></legend>
+                        
+                        <div class="form-group">
+                            <label for="nomeCompleto">Nome Completo *</label>
+                            <input type="text" id="nomeCompleto" name="nomeCompleto" required placeholder="Digite seu nome completo">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required placeholder="Digite seu e-mail">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone *</label>
+                                <input type="tel" id="telefone" name="telefone" required placeholder="Inclua o DDD e o número">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cpf">CPF *</label>
+                            <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00 ou apenas números">
+                        </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend><h2>Endereço</h2></legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cep">CEP *</label>
+                                <input type="text" id="cep" name="cep" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="uf">UF *</label>
+                                <select id="uf" name="uf" required>
+                                    <option value="">Selecione</option>
+                                    <option value="AC">AC</option>
+                                    <option value="AL">AL</option>
+                                    <option value="AP">AP</option>
+                                    <option value="AM">AM</option>
+                                    <option value="BA">BA</option>
+                                    <option value="CE">CE</option>
+                                    <option value="DF">DF</option>
+                                    <option value="ES">ES</option>
+                                    <option value="GO">GO</option>
+                                    <option value="MA">MA</option>
+                                    <option value="MT">MT</option>
+                                    <option value="MS">MS</option>
+                                    <option value="MG">MG</option>
+                                    <option value="PA">PA</option>
+                                    <option value="PB">PB</option>
+                                    <option value="PR">PR</option>
+                                    <option value="PE">PE</option>
+                                    <option value="PI">PI</option>
+                                    <option value="RJ">RJ</option>
+                                    <option value="RN">RN</option>
+                                    <option value="RS">RS</option>
+                                    <option value="RO">RO</option>
+                                    <option value="RR">RR</option>
+                                    <option value="SC">SC</option>
+                                    <option value="SP">SP</option>
+                                    <option value="SE">SE</option>
+                                    <option value="TO">TO</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cidade">Cidade *</label>
+                            <input type="text" id="cidade" name="cidade" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bairro">Bairro *</label>
+                            <input type="text" id="bairro" name="bairro" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="logradouro">Logradouro *</label>
+                            <input type="text" id="logradouro" name="logradouro" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="numero">Número *</label>
+                                <input type="text" id="numero" name="numero" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="complemento">Complemento</label>
+                                <input type="text" id="complemento" name="complemento">
+                            </div>
+                        </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend><h2>Plano Escolhido</h2></legend>
+                        
+                        <div class="form-group">
+                            <label for="plano">Plano *</label>
+                            <select id="plano" name="plano" required>
+                                <option value="">Selecione seu plano</option>
+                                <option value="mensal">Plano Mensal - R$ 150/mês</option>
+                                <option value="trimestral">Plano Trimestral - R$ 120/mês (Mais Popular)</option>
+                                <option value="anual">Plano Anual - R$ 100/mês (Melhor Custo-Benefício)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="objetivo">Qual seu principal objetivo? *</label>
+                            <select id="objetivo" name="objetivo" required>
+                                <option value="">Selecione</option>
+                                <option value="emagrecimento">Emagrecimento</option>
+                                <option value="ganho-massa">Ganho de Massa Muscular</option>
+                                <option value="condicionamento">Condicionamento Físico</option>
+                                <option value="reabilitacao">Reabilitação/Lesões</option>
+                                <option value="saude">Melhoria da Saúde Geral</option>
+                                <option value="performance">Performance Esportiva</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experiencia">Qual sua experiência com exercícios? *</label>
+                            <select id="experiencia" name="experiencia" required>
+                                <option value="">Selecione</option>
+                                <option value="iniciante">Iniciante (pouco ou nenhum exercício)</option>
+                                <option value="basico">Básico (exercícios ocasionais)</option>
+                                <option value="intermediario">Intermediário (exercícios regulares)</option>
+                                <option value="avancado">Avançado (exercícios intensos)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="observacoes">Observações Adicionais</label>
+                            <textarea id="observacoes" name="observacoes" rows="4" placeholder="Conte-nos sobre alguma limitação física, preferências de horário, ou qualquer informação que considere relevante..."></textarea>
+                        </div>
+                </fieldset>
+
+                <fieldset class="form-section">
+                    <legend><h2>Termos e Condições</h2></legend>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="termos" name="termos" required>
+                                Li e aceito os <a href="#" target="_blank">Termos e Condições</a> e a <a href="#" target="_blank">Política de Privacidade</a> *
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="boletim" name="boletim">
+                                Desejo receber dicas de treino e promoções por e-mail
+                            </label>
+                        </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-button">Finalizar Matrícula</button>
+                    <p class="form-note">* Campos obrigatórios</p>
+                </div>
+            </form>
+        </section>
+
+        <!-- Informações Adicionais -->
+        <section class="informacoes-adicionais">
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>🔒 Dados Seguros</h3>
+                    <p>Suas informações são protegidas e utilizadas apenas para fins de matrícula e comunicação</p>
+                </article>
+                <article class="info-card">
+                    <h3>⚡ Confirmação Rápida</h3>
+                    <p>Após o envio, entraremos em contato em até 24 horas para confirmar sua matrícula</p>
+                </article>
+                <article class="info-card">
+                    <h3>💬 Suporte Total</h3>
+                    <p>Nossa equipe está disponível para esclarecer qualquer dúvida sobre o processo</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <address class="footer-section">
+                <h3>Contato</h3>
+                <p><a href="https://wa.me/5581967919009" target="_blank">(81) 96791-9009</a></p>
+                <p><a href="mailto:cesar@personaltrainer.com">cesar@personaltrainer.com</a></p>
+                <p>Recife, PE</p>
+            </address>
+            <section class="footer-section">
+                <h3>Horários</h3>
+                <p>Segunda a Sexta: 6h às 22h</p>
+                <p>Sábado: 7h às 18h</p>
+                <p>Domingo: 8h às 14h</p>
+            </section>
+            <section class="footer-section">
+                <h3>Redes Sociais</h3>
+                <p>Instagram: @cesarhenrique</p>
+                <p>Facebook: César Henrique Personal</p>
+                <p>YouTube: César Henrique Fitness</p>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 César Henrique Personal Trainer. Todos os direitos reservados.</p>
+            <p><a href="termos-uso.html" style="color: var(--accent); text-decoration: none;">Termos de Uso</a> | <a href="politica-privacidade.html" style="color: var(--accent); text-decoration: none;">Política de Privacidade</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
